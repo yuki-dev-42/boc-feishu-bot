@@ -1,36 +1,12 @@
 {
-  "week_key": "2026-W50",
+  "week_key": "2026-W51",
   "currency": "美元",
   "records": [
     {
-      "created_at": "2026-12-08 01:28",
+      "created_at": "2026-12-15 07:14",
       "weekday": "周二",
-      "source_time": "01:24:41",
-      "price": 665.58
-    },
-    {
-      "created_at": "2026-12-09 01:05",
-      "weekday": "周三",
-      "source_time": "00:59:47",
-      "price": 666.18
-    },
-    {
-      "created_at": "2026-12-10 03:20",
-      "weekday": "周四",
-      "source_time": "02:48:46",
-      "price": 666.43
-    },
-    {
-      "created_at": "2026-12-11 05:15",
-      "weekday": "周五",
-      "source_time": "02:50:21",
-      "price": 666.85
-    },
-    {
-      "created_at": "2026-12-12 06:18",
-      "weekday": "周六",
-      "source_time": "05:55:24",
-      "price": 667.23
+      "source_time": "06:40:34",
+      "price": 668.53
     }
   ]
 }
