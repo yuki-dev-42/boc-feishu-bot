@@ -19,6 +19,12 @@
       "weekday": "周三",
       "source_time": "21:01:29",
       "price": 665.19
+    },
+    {
+      "created_at": "2026-12-31 21:25",
+      "weekday": "周四",
+      "source_time": "21:21:35",
+      "price": 665.43
     }
   ]
 }
